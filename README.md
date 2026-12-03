@@ -10,6 +10,6 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-kreutzx-one-line-only-
 
 ## Entry
 
-> ★☆☆☆☆ He locks the bedroom door at night. At 3am I sprint across his bare ankle. Tonight, the other one.
+> ★☆☆☆☆ He locks the bedroom door at night. At 3am I sprint across his bare ankle. He calls it love. I call it rent.
 
-104 characters.
+114 characters.

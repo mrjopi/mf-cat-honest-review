@@ -10,7 +10,7 @@ read-only filesystem.
 
 import os
 
-ENTRY = "★☆☆☆☆ He locks the bedroom door at night. At 3am I sprint across his bare ankle. Tonight, the other one."
+ENTRY = "★☆☆☆☆ He locks the bedroom door at night. At 3am I sprint across his bare ankle. He calls it love. I call it rent."
 
 
 def main():
